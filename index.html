@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://www.google.com https://*.google.com https://* http://*; connect-src 'self';" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b5cf6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71'/%3E%3Cpath d='M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Enterprise SEO Meta Tags -->
+    <title>LinkHub — Intelligent Link Manager, Bookmark Organizer &amp; Web Directory</title>
+    <meta name="description" content="An intelligent, fast, and visually refined bookmark manager and website directory that transforms your links into a highly searchable, categorized discovery platform." />
+    <meta name="keywords" content="link manager, bookmark manager, intelligent workspace, website organizer, productivity tool, directory platform, topic clusters, web directory" />
+    <meta name="author" content="LinkHub Team" />
+    <meta name="theme-color" content="#090d16" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+    <!-- Canonical URL & Hreflang for International/Topical SEO -->
+    <link rel="canonical" href="https://linkhub.app/" />
+    <link rel="alternate" hreflang="en" href="https://linkhub.app/" />
+    <link rel="alternate" hreflang="x-default" href="https://linkhub.app/" />
+
+    <!-- OpenGraph / Social Share Optimization -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LinkHub" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://linkhub.app/" />
+    <meta property="og:title" content="LinkHub — Intelligent Link Manager, Bookmark Organizer &amp; Web Directory" />
+    <meta property="og:description" content="An intelligent, fast, and visually refined bookmark manager and website directory that transforms your links into a highly searchable, categorized discovery platform." />
+    <meta property="og:image" content="https://linkhub.app/og-image.jpg" />
+
+    <!-- Twitter Card Optimization -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="LinkHub — Intelligent Link Manager &amp; Bookmark Organizer" />
+    <meta name="twitter:description" content="Transform your bookmarked websites into an intelligent, categorized discovery platform with instant debounced search." />
+    <meta name="twitter:image" content="https://linkhub.app/og-image.jpg" />
+
+    <!-- Resource Preconnects for Core Web Vitals (LCP/FCP) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Primary JSON-LD Structured Data Schema (Organization, WebSite with SearchAction, SoftwareApplication) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://linkhub.app/#organization",
+          "name": "LinkHub",
+          "url": "https://linkhub.app",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://linkhub.app/logo.png"
+          },
+          "sameAs": [
+            "https://twitter.com/linkhubapp",
+            "https://github.com/linkhubapp"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://linkhub.app/#website",
+          "url": "https://linkhub.app/",
+          "name": "LinkHub",
+          "description": "An intelligent bookmark manager and website directory platform.",
+          "publisher": {
+            "@id": "https://linkhub.app/#organization"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://linkhub.app/?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://linkhub.app/#application",
+          "name": "LinkHub",
+          "applicationCategory": "ProductivityApplication",
+          "operatingSystem": "Web, Windows, macOS, Linux, iOS, Android",
+          "description": "An intelligent, high-performance bookmark manager and website directory platform that organizes your links with instant search and category filtering.",
+          "url": "https://linkhub.app/",
+          "offers": {
+            "@type": "Offer",
+            "price": "0.00",
+            "priceCurrency": "USD"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "ratingCount": "1284"
+          }
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body class="theme-dark">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

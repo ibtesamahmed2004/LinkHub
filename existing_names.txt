@@ -1,0 +1,388 @@
+﻿123apps
+21st
+365 Data Science
+60fps
+Adobe Express
+Adobe Firefly
+Aeon
+AeroLOPA
+AhaConvert
+AI Engineering from Scratch
+AI Valley
+AIChief
+AIML API
+AIxploria
+AlternativeTo
+Animagraffs
+AnimateAI
+Anime.js
+Animmaster Lib
+Animos
+AnswerThePublic
+AnswerThis
+Anthropic Courses
+AppAlchemy
+Arc Browser
+Architecto
+Arena AI Leaderboard
+arXiv.org e-Print archive
+Asanify
+AutoGluon
+Automatetheboringstuff
+Ava Video Creation
+Avidnote
+AWS
+Banana Prompts
+Base44
+Behance
+Bolt.new
+BooSend
+Browser Use Cloud
+Builder.io
+Builders Archive
+Canarytokens
+Canva
+Castmagic
+Chatbase
+ChatGPT
+ChatGPT Image Prompts
+CheatSheets.zip
+Checklist Design
+Claude
+Clay
+Clever Humanizer
+Clipchamp
+Clipdrop
+Cloudflare
+CodeWithHarry DSA
+Coding Interview University
+Colab Notebook
+CommonTools
+Composio
+Consensus
+Coolors
+Copy.ai
+Coursera
+CreatorsVault
+Cron / Notion Calendar
+Cursify
+Cursor
+DAREBEE
+Dark
+Dazl
+Decohere
+Deepai
+Denovo
+Descript
+Design.com
+Devhints
+D-ID AI Video
+DigitalOcean
+Discord
+Docker
+Dora.run
+Dribbble
+Drizzle ORM
+Dubverse
+edX
+Elementsofai
+ElevenLabs
+Elicit
+EmailOSINT
+Emergent.sh
+Emojis.sh
+Endless Tools
+Excalidraw
+Explainpaper
+ExplainShell
+fal.ai
+Featured Free Lottie Animations
+Feedough Prompt Generator
+Figma
+Firecrawl
+Fireflies AI
+Fish Audio
+Flourish
+Fly.io
+FMovies
+Font Interceptor
+Framer
+Free for Developers
+Freebuff Chat
+freeCodeCamp
+Freepik
+Funes World
+Futurepedia
+FutureSkills Prime
+Genspark
+GetMulti
+Gitingest
+Glass3D
+GoalKicker.com
+Google AI Studio
+Google Drive
+Google Firebase
+Google Fonts
+Google Gemini
+Google Labs Flow
+Google Labs Pomelli
+Google NotebookLM
+Google Scholar
+Grabify
+Guerrilla Mail
+GummySearch
+HackerAI
+Hailuo AI
+Haiper AI
+Have I Been Pwned
+Hedra
+Helium AI
+Hera
+Higgsfield AI
+HIX AI
+Htmlrev
+Humbot AI
+Hunyuan Video
+Iconify
+Ideogram
+IELTS preparation
+Ifixit
+Image Colorizer
+Immersity AI
+Intelligence X
+Internet Archive
+InVideo AI
+IT Tools
+Jasper AI
+Jenni AI
+Jitter Video
+Julius AI
+Kaggle
+Keevx
+Khan Academy
+Kimi AI
+Kling AI
+Krea AI
+Le Chat Mistral
+LeapScholar
+Learn Prompting
+LeetCode
+Leonardo AI
+LetsUpgrade
+Levels.fyi
+Lexica Art
+Linear
+LingÐ¾Hut
+LinkedIn
+ListKit
+Logo Diffusion
+Lordicon
+Lovable
+Lucide Icons
+Luma Dream Machine
+Madgicx
+Magic Studio
+MagicPath AI
+MAGIX
+Magnific AI
+Make.com
+Manus AI
+ManyPixels Illustrations
+MathGPT
+Maximize
+MCP Market
+Me Qr
+Meme Templates Flickmeme
+MemeMusic
+Memes
+Mercury
+Meta AI
+MGX MetaGPT
+Microsoft Designer
+Midjourney
+Midlibrary
+Mixo
+MoeWalls
+MongoDB
+Monica AI
+MotionSites
+Moz SEO
+n8n Automation
+n8n Courses
+Napkin AI
+NeetCode
+Neon
+Next.js
+Notion
+Obsidian
+OmniDimension
+OmniHuman-1
+OmniTools
+Onboarding
+Online Free Templates
+Open Source Alternatives
+OpenAI Academy
+OpenAI Platform
+OpenArt AI
+OpenRouter
+OpusClip
+Origami Guide
+Originality AI
+Originkit
+Oscar Downloader
+OSINT4ALL
+Ovi Video Generator
+OWASP
+Package Design AI
+Paper Design App
+Paper Design Shaders
+Paperpal
+Papers with Code
+PDFaid
+Perplexity
+Pi AI
+Pi PPT
+Pika
+Pixabay
+Pixcap
+Pixie
+PixVerse
+PlanetScale
+Planning Hacks
+Playground AI
+PNG images
+Polsia
+Postman
+Prisma
+Product Hunt
+Project Gutenberg
+PromeAI
+Prompt Hackers
+PromptVine
+Psdly Resources
+Qrcode Ai
+QuiverAI Icons
+Qwen Studio
+Railway
+Raindrop.io
+Raindrop.io
+Raycast
+Raylight
+React
+Realtime Colors
+Receive SMS Online
+Recent Design
+Redis
+Refero Design
+Relume
+Remaker AI
+Render
+Replicate
+Replit
+ResearchRabbit
+Resourify
+Responsively App
+Resume Worded
+roadmap.sh
+Rocket.new
+Rork
+Rowboat AI
+Runway
+SaaS Prompts
+Same.new
+Saylor Academy
+SciSpace
+Scite AI
+ScrapeGraphAI
+SeaArt AI
+Seedance
+Sejda PDF
+Sentry
+ShaderGradient
+Shodan
+Shots.so
+Sintra AI
+Slack
+SlideTeam
+SocialSonic
+SPACE TYPE GENERATOR
+Speedtest by Ookla
+Spline Design
+Spotify Downloader
+Stable Diffusion Online
+Staying Code Visualization Platform
+Stirling PDF
+Stitch
+Stitch
+Stripe
+Student Discounts
+Stylar AI
+Substack
+Suno
+Supabase
+Supahero
+Supertools
+SVG Repo
+Swishy
+Swishy AI Animator
+Symbolab
+Sync.so
+Tabler Icons
+Tailwind CSS
+Takeuforward A2Z DSA
+Teamblind
+Temp Mail
+Testmail.app
+TextCortex
+The Odin Project
+The Perfect Resume
+There's An AI For That
+Thiings
+TinyWow
+TMovies
+Todoist
+Toolchat
+Toolspine
+TradingView
+Trickle
+Tripo Studio
+TwainGPT Humanizer
+TypeScript
+Udemy
+UI UX Pro Max
+UIBall
+Uilora
+Uizard
+Uncensored AI
+unDraw Illustrations
+Unsecured API Keys
+Unsplash
+upGrad
+URL Masker
+v0 by Vercel
+Vapi AI
+Vectorizer AI
+VEED.io
+Vercel
+Vibe Prospecting
+Vibecodecomponents
+VibeUI
+VirusTotal
+Vite
+Voice.ai
+Voicemaker
+Wan AI Video
+Webflow
+Wellfound
+WhatsMyName
+Wikipedia
+Wise
+Wolfram Alpha
+Womp 3D
+World Geography Games
+Yandex
+Yapper AI
+YouMind
+YouWare
+Z Image Turbo
+Z.ai Chatbot
