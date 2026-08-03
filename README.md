@@ -305,7 +305,7 @@ SOFTWARE.
 
 - **Author:** Mohammad Ibtesam Ahmed
 - **GitHub:** [@ibtesamahmed2004](https://github.com/ibtesamahmed2004)
-- **LinkedIn:** [Mohammad Ibtesam Ahmed](https://linkedin.com/in/your-profile)
+- **LinkedIn:** [Mohammad Ibtesam Ahmed](https://www.linkedin.com/in/mohammad-ibtesam-ahmed-538b37266/)
 - **Email:** anonymousbaccha9@gmail.com
 - **Issues:** [Open an Issue](https://github.com/ibtesamahmed2004/linkhub/issues)
 - **Feature Requests:** [Request a Feature](https://github.com/ibtesamahmed2004/linkhub/issues/new)
