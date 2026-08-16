@@ -11374,5 +11374,28 @@
         "isFavorite": false,
         "lastOpenedAt": null,
         "openCount": 0
+    },
+    {
+        "id": "bm-528",
+        "name": "Agent QA",
+        "officialUrl": "https://github.com/vostride/agent-qa",
+        "savedUrl": null,
+        "category": "Developer Tools & Resources",
+        "subcategory": "Testing",
+        "shortUseCase": "Natural-language web and mobile regression QA",
+        "description": "Run application regression workflows through a CLI or MCP server with retained screenshots, DOM, network, and console evidence plus failure triage.",
+        "tags": [
+            "qa",
+            "testing",
+            "browser-automation",
+            "mobile-testing",
+            "mcp"
+        ],
+        "favicon": "https://github.com/vostride.png",
+        "popularityScore": null,
+        "dateAdded": "2026-08-16",
+        "isFavorite": false,
+        "lastOpenedAt": null,
+        "openCount": 0
     }
 ]
